@@ -122,7 +122,3 @@ sequenceDiagram
 ## Deployment notes
 
 Deploy `frontend` as a Vite static site and `backend` as a Node.js service. Use MongoDB Atlas in production. Set the deployed frontend URL in `CLIENT_URL`, set `VITE_API_URL=https://your-api-domain/api`, and configure Firebase Authorized Domains to include the deployed frontend host. Add the production domain to your CORS and Firebase settings before testing authentication.
-
-## Product photography
-
-The seeded sample catalogue uses remote photo URLs from Unsplash as realistic placeholders. Replace them with your own licensed images before a commercial launch. The image URLs are kept in `backend/scripts/seedCatalog.js` and `frontend/src/data/catalog.js`.
